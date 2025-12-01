@@ -28,3 +28,4 @@ The game saves your results to a file called `scores.txt`.
 
 ```bash
 python mastermind.py
+(or python3 mastermind.py depending on your system)
