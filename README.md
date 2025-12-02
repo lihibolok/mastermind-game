@@ -26,6 +26,5 @@ The game saves your results to a file called `scores.txt`.
 
 ## How to run
 
-```bash
 python mastermind.py
 (or python3 mastermind.py depending on your system)
